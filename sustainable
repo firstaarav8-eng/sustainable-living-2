@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Go Green, Save Earth</title>
+</head>
+
+<body bgcolor="lightgreen">
+
+    <h1 align="center">Sustainable Living and Green Technology</h1>
+
+    <hr>
+
+    <h2>Introduction</h2>
+    <p>
+        Sustainable living is a deliberate lifestyle choice centered on minimizing our consumption of Earth’s finite resources to ensure that future generations inherit a healthy, viable planet. At its core, this philosophy requires individuals and societies to reject a culture of disposable convenience and instead adopt practices that actively reduce their carbon, water, and waste footprints. The urgency for this shift has never been greater, as modern over-exploitation drives catastrophic environmental crises like severe pollution, global climate change, rapid resource depletion, and a devastating loss of biodiversity due to habitat destruction. To combat these threats, individuals can implement impactful everyday habits, such as strictly following the principles of reducing, reusing, and recycling to keep plastics out of landfills and oceans. By combining these waste-reduction habits with practical domestic conservation—such as fixing water leaks, using energy-efficient appliances, switching to public transit or electric vehicles, and supporting green technologies like solar and wind power—we can collectively restore ecological balance and protect our planet's vital ecosystems.
+    </p>
+
+    <h2>Types of Green Technologies</h2>
+    <ul>
+        <li>Solar Energy</li>
+        <li>Wind Energy</li>
+        <li>Rainwater Harvesting</li>
+        <li>Electric Vehicles</li>
+        <li>Recycling Technologies</li>
+    </ul>
+
+    <h2>Effects of Unsustainable Living</h2>
+    <ul>
+        <li>Pollution of air, water, and land</li>
+        <li>Climate Change and Global Warming</li>
+        <li>Resource Depletion</li>
+        <li>Loss of Biodiversity</li>
+    </ul>
+
+    <h2>Sustainable Living Tips</h2>
+    <ul>
+        <li>Reduce, Reuse, and Recycle</li>
+        <li>Save Electricity and Water</li>
+        <li>Use Public Transport or Carpool</li>
+        <li>Avoid Single-Use Plastic</li>
+        <li>Plant More Trees</li>
+    </ul>
+
+    <h2>Images</h2>
+
+    <img src="Images/Solar.png" alt="solar panel" width="450px">
+    <p>Solar panels convert sunlight into clean and renewable energy.</p>
+
+    <img src="Images/wind.png" alt="wind turbine" width="300px">
+    <p>Wind turbines generate electricity using the power of wind.</p>
+
+    <img src="Images/Recycling.png" alt="Recycling" width="550px">
+    <p>Recycling helps reduce waste and protects the environment.</p>
+
+    <h2>Useful Hyperlink</h2>
+
+    <a href="https://www.unep.org" target="_blank">
+        United Nations Environment Programme (UNEP)
+    </a>
+
+    <hr>
+
+    <footer>
+        <p align="center">
+            <b>Created By: ARABH SINGH</b>
+        </p>
+    </footer>
+
+</body>
+</html>
